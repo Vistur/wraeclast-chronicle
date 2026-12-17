@@ -1,0 +1,11 @@
+{
+  "name": "poe2-castle-recorder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "record": "node src/record.ts",
+    "test": "node --test src/record.test.ts"
+  }
+}
